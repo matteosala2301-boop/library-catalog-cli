@@ -1,0 +1,15 @@
+type,title,author,year,specificValue,categoryPath
+PAPER,Clean Code,Robert C. Martin,2008,464,Tech
+EBOOK,Clean Architecture,Robert C. Martin,2017,EPUB,Tech
+AUDIOBOOK,The Pragmatic Programmer,David Thomas,2019,540,Tech
+PAPER,Effective Java,Joshua Bloch,2018,416,Tech/Java
+EBOOK,Head First Java,Kathy Sierra,2005,PDF,Tech/Java
+PAPER,The Phoenix Project,Gene Kim,2013,345,Tech/DevOps
+AUDIOBOOK,The DevOps Handbook,Gene Kim,2016,480,Tech/DevOps
+PAPER,"1984, A Novel",George Orwell,1949,328,Fiction/Classic
+AUDIOBOOK,Pride and Prejudice,Jane Austen,1813,720,Fiction/Classic
+PAPER,Dune,Frank Herbert,1965,688,Fiction/SciFi
+EBOOK,Neuromancer,William Gibson,1984,MOBI,Fiction/SciFi
+AUDIOBOOK,The Hobbit,J.R.R. Tolkien,1937,660,Fiction
+PAPER,Charlotte's Web,E.B. White,1952,192,Kids
+EBOOK,Harry Potter and the Philosopher's Stone,J.K. Rowling,1997,PDF,Kids

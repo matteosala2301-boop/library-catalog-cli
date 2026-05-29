@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local exam notes (not part of submission; kept on disk only)
+docs/
+
+# sample/my-catalog.csv (optional: personal saves during demo)
